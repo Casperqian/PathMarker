@@ -4,7 +4,7 @@
 
 [![Hugging Face model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue)](https://huggingface.co/Casperhhh/PathMarker)
 
-[Installation](#installation) · [Segmentation](#segmentation) · [Tumor profiling](#tumor-profiling) · [Clinical prediction and biomarker discovery](#clinical-prediction-and-biomarker-discovery)
+[Installation](#installation) · [Notebook demo](#notebook-demo) · [Segmentation](#segmentation) · [Tumor profiling](#tumor-profiling) · [Clinical prediction and biomarker discovery](#clinical-prediction-and-biomarker-discovery)
 
 ## Abstract
 
@@ -28,6 +28,20 @@ python -m pip install -e './sam3[train,dev]' einops pillow wandb pytorch-lightni
 ```
 
 This installs the local package in editable mode, its training and development dependencies, and the additional libraries in the same environment. Whole-slide processing also requires [OpenSlide](https://openslide.org/download/) and its Python bindings. KFB slides require the vendor's `Aslide` reader.
+
+## Notebook demo
+
+Open the [PathMarker demo notebook](notebooks/pathmarker_demo.ipynb) to compare ground truth with text, box, and point prompt predictions on five tissue and five cellular examples. The final section lets you place positive and negative points interactively in a browser.
+
+After installing PathMarker and requesting access to the [model weights on Hugging Face](https://huggingface.co/Casperhhh/PathMarker), run the following from the repository root:
+
+```bash
+python -m pip install jupyterlab matplotlib ipympl ipywidgets
+hf auth login
+jupyter lab notebooks/pathmarker_demo.ipynb
+```
+
+The example images and binary masks are resized patches from [SICAPv2](https://data.mendeley.com/datasets/9xxm58dvs3/2), [Lung-Seg](https://zenodo.org/records/12818382), [Digital Pathology Dataset for Prostate Cancer Diagnosis](https://zenodo.org/records/5971764), [HuBMAP](https://www.kaggle.com/competitions/hubmap-hacking-the-human-vasculature), [DigestPath](https://digestpath2019.grand-challenge.org/Home/), [CoNIC](https://conic-challenge.grand-challenge.org/), and [PanNuke](https://warwick.ac.uk/fac/cross_fac/tia/data/pannuke/). The examples retain their source dataset terms, including [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for CoNIC and PanNuke and [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for Lung-Seg.
 
 ## Segmentation
 
