@@ -4,7 +4,7 @@
 
 [![Hugging Face model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue)](https://huggingface.co/Casperhhh/PathMarker)
 
-[Installation](#installation) · [Notebook demo](#notebook-demo) · [Segmentation](#segmentation) · [Tumor profiling](#tumor-profiling) · [Clinical prediction and biomarker discovery](#clinical-prediction-and-biomarker-discovery)
+[Installation](#installation) · [Notebook demo](#notebook-demo) · [Segmentation](#segmentation) · [Tumor profiling](#tumor-profiling) · [Downstram tasks](#downstream-tasks)
 
 ## Abstract
 
@@ -71,7 +71,7 @@ bash biomarker/tme/run_tme_readout_cpu.sh
 
 Set `LIMIT_SLIDES=0` for the full cohort. The pipeline writes per-slide feature tables and a cohort matrix at `OUTPUT_ROOT/<COHORT>/TME_Readout_Matrix.csv`. The [feature schema](biomarker/tme/TME_Readout_Format.csv) lists the measurements.
 
-## Clinical prediction and biomarker discovery
+## Downstream tasks
 
 The framework aggregates slide features by case, selects a feature panel on development data, and evaluates the fitted model on a fixed external cohort. Choose a task from the [task configuration](biomarker/downstream/lasso/settings.py). From the repository root:
 
