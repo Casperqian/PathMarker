@@ -4,7 +4,7 @@
 
 [![Hugging Face model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue)](https://huggingface.co/Casperhhh/PathMarker)
 
-[Installation](#installation) · [Notebook demo](#notebook-demo) · [Segmentation](#segmentation) · [Tumor profiling](#tumor-profiling) · [Downstram tasks](#downstream-tasks)
+[Installation](#installation) · [Notebook demo](#notebook-demo) · [Segmentation](#segmentation) · [Tumor profiling](#tumor-profiling) · [Downstream tasks](#downstream-tasks)
 
 ## Abstract
 
