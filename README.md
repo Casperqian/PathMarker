@@ -31,9 +31,9 @@ This installs the local package in editable mode, its training and development d
 
 ## Notebook demo
 
-Open the [PathMarker demo notebook](notebooks/pathmarker_demo.ipynb) to compare ground truth with text, box, and point prompt predictions on five tissue and five cellular examples. The final section lets you place positive and negative points interactively in a browser.
+Open the [demo notebook](notebooks/pathmarker_demo.ipynb) to compare ground truth with text, box, and point prompt predictions on five tissue and five cellular examples. The final section lets you place positive and negative points interactively in a browser.
 
-After installing PathMarker and requesting access to the [model weights on Hugging Face](https://huggingface.co/Casperhhh/PathMarker), run the following from the repository root:
+After installing PathMarker and requesting access to the [model weights](https://huggingface.co/Casperhhh/PathMarker), run the following from the repository root:
 
 ```bash
 python -m pip install jupyterlab matplotlib ipympl ipywidgets
