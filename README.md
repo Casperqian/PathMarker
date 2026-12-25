@@ -1,4 +1,4 @@
-# PathMarker: Unified Pathology Image Segmentation
+# PathMarker: Bridging Pathology Image Segmentation, Clinical Translation, and Scientific Discovery
 
 **A Unified Foundation Model for Quantitative Tumor Profiling and Interpretable Biomarker Discovery**
 
